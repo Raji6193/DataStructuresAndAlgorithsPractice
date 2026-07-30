@@ -2,9 +2,7 @@ package DataStructuresAndAlgorithmsPractice.Sorting.CountSort;
 
 import org.junit.Test;
 
-import java.lang.reflect.Array;
 import java.util.Arrays;
-import java.util.Map;
 
 public class CountSort {
 

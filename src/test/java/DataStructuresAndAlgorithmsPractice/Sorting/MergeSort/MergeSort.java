@@ -21,7 +21,7 @@ public class MergeSort {
     public void sort(int[] nums, int start, int end) {
         if(start>=end) return;
         int mid = (start+end)/2;
-        sort(nums, 0,mid);
+        sort(nums, start,mid);
         sort(nums,mid+1, end);
         mergeTwoArrays(nums, start, mid, end);
     }
