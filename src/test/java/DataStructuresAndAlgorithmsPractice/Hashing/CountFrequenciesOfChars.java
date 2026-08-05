@@ -11,21 +11,30 @@ public class CountFrequenciesOfChars {
         countFrequenciesOfChars(str);
     }
 
+    @Test
+    public void testCountFrequenciesOfInt() {
+        int[] nums = {1, 2, 3, 4, 9, 2, 4};
+        countFrequenciesOfInt(nums);
+    }
+
     public void countFrequenciesOfChars(String str) {
-        int[] ascii = new int[128];
+        int[] ascii = new int[26];
+
         for (int i = 0; i < str.length(); i++) {
-            ascii[str.charAt(i)]++;
-        }
-        System.out.println(Arrays.toString(ascii));
-        
-        int[] ascii2 = new int[26];
-        
-        for (int i=0; i<str.length(); i++) {
             if (Character.isLowerCase(str.charAt(i))) {
-                ascii2[str.charAt(i) - 'a']++;
+                ascii[str.charAt(i) - 'a']++;
             }
         }
-        System.out.println(Arrays.toString(ascii2));
+        System.out.println(Arrays.toString(ascii));
+    }
+
+    public void countFrequenciesOfInt(int[] nums) {
+        int[] ascii = new int[10];
+
+        for (int i = 0; i < nums.length; i++) {
+            ascii[nums[i]]++;
+        }
+        System.out.println(Arrays.toString(ascii));
     }
 }
         

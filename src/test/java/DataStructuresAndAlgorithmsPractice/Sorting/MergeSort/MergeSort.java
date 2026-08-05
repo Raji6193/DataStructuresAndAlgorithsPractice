@@ -19,10 +19,10 @@ public class MergeSort {
     }
 
     public void sort(int[] nums, int start, int end) {
-        if(start>=end) return;
+        if(start>=end) return; // base case
         int mid = (start+end)/2;
-        sort(nums, start,mid);
-        sort(nums,mid+1, end);
+        sort(nums, start,mid); //left recursive call
+        sort(nums,mid+1, end); // right recursive call
         mergeTwoArrays(nums, start, mid, end);
     }
 

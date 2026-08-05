@@ -29,13 +29,6 @@ import java.util.List;
 public class GroupAnagrams {
 
     @Test
-    public void testGroupAnagramsWithTarget() {
-        String s = "af";
-        String p = "be";
-        System.out.println(anagramsWithTarget(s, p));
-    }
-
-    @Test
     public void testGroupAnagrams() {
         String[] strs = {"eat", "tea", "tan", "ate", "nat", "bat"};
         System.out.println(groupAnagrams(strs));
@@ -78,23 +71,6 @@ public class GroupAnagrams {
             ascii[s.charAt(i) - 'a']++;
         }
         return Arrays.toString(ascii);
-    }
-
-    public List<Integer> anagramsWithTarget(String s, String p) {
-        List<Integer> anagramlist = new ArrayList<>();
-        int left = 0;
-        int right = left + p.length();
-        String pAscii = returnAsciiVersionOfString(p);
-        while (left <= right && right <= s.length()) {
-            String subString = s.substring(left, right);
-            String subStringAscii = returnAsciiVersionOfString(subString);
-           if(subStringAscii.equals(pAscii))
-               anagramlist.add(left);
-            left++;
-            right++;
-        }
-
-        return anagramlist;
     }
 
     public int returnAsciiValueOfString(String s) {
