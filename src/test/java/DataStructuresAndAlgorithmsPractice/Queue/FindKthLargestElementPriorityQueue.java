@@ -6,6 +6,14 @@ import java.util.PriorityQueue;
 
 public class FindKthLargestElementPriorityQueue {
 
+    /*
+    Heap
+    to calculate
+                left child = 2*i+1
+                Right child = 2*i+2
+                parent      = (i-1)/2
+     */
+
     @Test
     public void test() {
         int[] nums = {2, 1, 7, 8, 5, 4};
