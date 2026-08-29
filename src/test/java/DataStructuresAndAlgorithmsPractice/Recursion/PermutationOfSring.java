@@ -33,7 +33,7 @@ public class PermutationOfSring {
         for (int i = l; i <= r; i++) {
             s = swap(l, i, s); // ABC -> ACB
             permutationHelper(s, l + 1, r, list);
-            // below swap is done as prt of back tracking
+            // below swap is done as part of back tracking
             s = swap(l, i, s); // ACB ->ABC
         }
     }
