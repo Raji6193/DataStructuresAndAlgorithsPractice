@@ -5,7 +5,7 @@ import org.junit.Test;
 import java.util.Arrays;
 
 public class ClimbingStairs {
-    //Fibonacci pattern
+    //Dynamic Programming - Fibonacci pattern
     //Leet code 70
 
     @Test
